@@ -149,11 +149,11 @@ class QuanLi {
             if (seach.getName().equalsIgnoreCase(tim)) {
                 seach.print();
                 check = false;
+                break;
             }
-
-            if (!check) {
-                System.out.println("Khong tim thay trong danh sach !");
-            }
+        }
+        if (check) {
+            System.out.println("Khong tim thay trong danh sach !");
         }
     }
 

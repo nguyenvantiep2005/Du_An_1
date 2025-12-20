@@ -2,6 +2,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
+// Class quan li danh ba
 class QuanLiDanhba {
     private String name;
     private String soDienThoai;
@@ -26,6 +27,7 @@ class QuanLiDanhba {
     }
 }
 
+// Class PhoneBook
 class PhoneBook {
     private List<QuanLiDanhba> array;
 
@@ -69,7 +71,8 @@ class PhoneBook {
     }
 }
 
-public class quanli {
+// Hàm Main
+public class QL_danhba {
     public static void main(String[] args) {
         System.out.println("QUẢN LÝ DANH BẠ");
         PhoneBook phoneBook = new PhoneBook();
